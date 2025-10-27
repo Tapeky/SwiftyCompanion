@@ -1,0 +1,37 @@
+include: package:flutter_lints/flutter.yaml
+
+linter:
+  rules:
+    # Style
+    - prefer_const_constructors
+    - prefer_const_declarations
+    - prefer_const_literals_to_create_immutables
+    - unnecessary_const
+    - unnecessary_new
+    - use_key_in_widget_constructors
+    
+    # Error prevention
+    - avoid_print
+    - avoid_empty_else
+    - always_declare_return_types
+    - always_require_non_null_named_parameters
+    - avoid_returning_null_for_void
+    
+    # Code organization
+    - prefer_single_quotes
+    - directives_ordering
+    - sort_constructors_first
+    - sort_unnamed_constructors_first
+    
+    # Best practices
+    - prefer_final_fields
+    - prefer_final_locals
+    - unnecessary_this
+    - use_rethrow_when_possible
+
+analyzer:
+  exclude:
+    - "**/*.g.dart"
+    - "**/*.freezed.dart"
+  errors:
+    invalid_annotation_target: ignore
